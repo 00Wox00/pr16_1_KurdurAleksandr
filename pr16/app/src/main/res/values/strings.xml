@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">pr16</string>
+    <string-array name="catNames">
+        <item>Треугольник</item>
+        <item>Прямоугольник</item>
+        <item>Круг</item>
+    </string-array>
+</resources>
